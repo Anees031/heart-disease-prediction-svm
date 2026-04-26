@@ -1,0 +1,19 @@
+# Heart Disease SVM Project - Required Packages
+
+# Core Data Science Libraries
+pandas>=1.3.0
+numpy>=1.21.0
+
+# Machine Learning
+scikit-learn>=1.0.0
+
+# Visualization
+matplotlib>=3.4.0
+seaborn>=0.11.0
+
+# Optional but recommended
+jupyter>=1.0.0          # For interactive notebooks
+ipython>=7.0.0          # Enhanced Python shell
+
+# For saving models (optional)
+joblib>=1.0.0          # Model serialization
